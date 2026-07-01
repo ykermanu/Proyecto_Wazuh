@@ -1,0 +1,2 @@
+arquitectura.md
+# Arquitectura implementada ## Servidor Wazuh- Plataforma: VMware- IP: 192.168.100.32- Componentes: Wazuh Manager, Wazuh Dashboard, Wazuh Indexer ## Agente Windows- Equipo: WIN-CLIENTE01- IP: 192.168.100.19- Sistema operativo: Windows 11 Home- Versión del agente: v4.14.5 ## Flujo Windows 11 genera eventos de seguridad. El agente Wazuh recolecta esos eventos y los envía al servidor Wazuh. El servidor analiza los eventos y genera alertas visibles en Threat Hunting.

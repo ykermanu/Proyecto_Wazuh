@@ -1,0 +1,2 @@
+04_activar_auditoria_logon.ps1
+# Activar auditoria de inicios de sesion en Windows auditpol /set /subcategory:"Inicio de sesion" /success:enable /failure:enable auditpol /get /subcategory:"Inicio de sesion" # Resultado esperado: # Inicio de sesion Aciertos y errores

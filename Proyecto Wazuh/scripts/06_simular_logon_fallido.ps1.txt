@@ -1,0 +1,2 @@
+06_simular_logon_fallido.ps1
+# Simulacion de inicio de sesion fallido # Ejecutar el comando y escribir una contrasena incorrecta cuando la pida. runas /user:%COMPUTERNAME%\diego.orbe cmd # Contrasena incorrecta de ejemplo: # 123456 # Eventos esperados: # Event ID 4625 # Regla Wazuh 60122 # Logon Failure - Unknown user or bad password

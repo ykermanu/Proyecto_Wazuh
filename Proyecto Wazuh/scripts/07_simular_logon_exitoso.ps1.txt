@@ -1,0 +1,2 @@
+07_simular_logon_exitoso.ps1
+# Simulacion de inicio de sesion exitoso con cuenta valida runas /user:%COMPUTERNAME%\diego.orbe cmd # Contrasena usada en la practica: # P@ssw0rd123! # Eventos esperados: # Event ID 4624 # Regla Wazuh 60118 # Windows Workstation Logon Success

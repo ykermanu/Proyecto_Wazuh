@@ -1,0 +1,2 @@
+14_busquedas_wazuh_dashboard.txt
+diego.orbe rule.id:100100 MITRE T1078 win.system.eventID:4624 win.system.eventID:4625

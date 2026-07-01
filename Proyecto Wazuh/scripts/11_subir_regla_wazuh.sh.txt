@@ -1,0 +1,2 @@
+11_subir_regla_wazuh.sh
+sudo tee /var/ossec/etc/rules/local_rules.xml > /dev/null <<'EOF' <group name="windows,windows_security,authentication_success,"> <rule id="100100" level="10"> <if_sid>60118</if_sid> <description>MITRE T1078 - Inicio de sesion exitoso fuera de horario laboral con cuenta valida detectado en Windows.</description> <mitre> <id>T1078</id> </mitre> </rule> </group> EOF

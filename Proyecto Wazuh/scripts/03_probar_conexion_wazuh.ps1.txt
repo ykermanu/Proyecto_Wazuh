@@ -1,0 +1,2 @@
+03_probar_conexion_wazuh.ps1
+# Prueba de conectividad con el servidor Wazuh $WazuhServer = "192.168.100.32" ping $WazuhServer Test-NetConnection $WazuhServer -Port 443 Test-NetConnection $WazuhServer -Port 1514 Test-NetConnection $WazuhServer -Port 1515

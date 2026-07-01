@@ -1,0 +1,2 @@
+12_reiniciar_wazuh_manager.sh
+udo systemctl restart wazuh-manager # Verificar estado del servicio: sudo systemctl status wazuh-manager # Resultado esperado: # active (running

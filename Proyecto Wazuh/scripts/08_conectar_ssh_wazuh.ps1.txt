@@ -1,0 +1,2 @@
+08_conectar_ssh_wazuh.ps1
+# Conexion SSH al servidor Wazuh ssh wazuh-user@192.168.100.32 # Contrasena: # wazuh # Prompt esperado al ingresar: # [wazuh-user@wazuh-server ~]$

@@ -1,0 +1,2 @@
+02_verificar_servicio_wazuh.ps1
+# Verificacion del servicio Wazuh Agent en Windows Get-Service WazuhSvc # Si esta detenido: Start-Service WazuhSvc Get-Service WazuhSvc # Para reiniciarlo: Restart-Service WazuhSvc Get-Service WazuhSvc

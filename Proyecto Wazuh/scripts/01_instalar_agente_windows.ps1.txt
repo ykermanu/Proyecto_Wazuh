@@ -1,0 +1,2 @@
+ 01_instalar_agente_windows.ps1
+# Instalacion del agente Wazuh en Windows 11 # Servidor Wazuh: 192.168.100.32 # Agente: WIN-CLIENTE01 $WazuhManager = "192.168.100.32" $AgentName = "WIN-CLIENTE01" $InstallerPath = "$env:TEMP\wazuh-agent.msi" Invoke-WebRequest -Uri "https://packages.wazuh.com/4.x/windows/wazuh-agent-4.14.5-1.msi"-OutFile $InstallerPath msiexec.exe /i $InstallerPath /q WAZUH_MANAGER="$WazuhManager" WAZUH_AGENT_NAME="$AgentName" Start-Service WazuhSvc Get-Service WazuhSvc

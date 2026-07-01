@@ -1,0 +1,2 @@
+05_crear_usuario_prueba.ps1
+# Crear usuario local de prueba $UserName = "diego.orbe" $Password = ConvertTo-SecureString "P@ssw0rd123!" -AsPlainText -Force New-LocalUser -Name $UserName -Password $Password -FullName "Diego Orbe" -Description "Usuario de prueba para laboratorio Wazuh MITRE T1078" Get-LocalUser -Name $UserName # Alternativa usada durante la practica: net user diego.orbe P@ssw0rd123! /add net user diego.orbe

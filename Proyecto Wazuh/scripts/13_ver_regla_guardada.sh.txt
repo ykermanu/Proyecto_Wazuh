@@ -1,0 +1,2 @@
+13_ver_regla_guardada.sh
+sudo cat /var/ossec/etc/rules/local_rules.xml

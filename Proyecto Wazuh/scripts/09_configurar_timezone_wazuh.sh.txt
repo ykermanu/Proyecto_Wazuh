@@ -1,0 +1,2 @@
+09_configurar_timezone_wazuh.sh
+ Verificar fecha actual date # Configurar zona horaria Ecuador sudo timedatectl set-timezone America/Guayaquil # Verificar nuevamente date
